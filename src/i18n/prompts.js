@@ -64,7 +64,7 @@ export const PROMPTS = {
   },
 
   "support-intro": {
-    am: "{category} ድጋፍ መርጠሻል። ለሷ ስለ ጥያቄሽ የድጋፍ ቡድናችን ከ{partner} ጋር እንዲስተባበር ጥያቄ ማስመዝገብ ትችያለሽ። የድጋፍ ቡድናችን ግንኙነት እንዲያገኙሽ ትፈልጊያለሽ? ለአዎ አንድ ተጫኚ። ለአይ ሁለት ተጫኚ። ለመድገም ዜሮ፣ ወደ ዋና ምርጫ ለመመለስ ዘጠኝ ተጫኚ።",
+    am: "{category} ድጋፍ መርጠሻል። ለሷ ስለ ጥያቄሽ የድጋፍ ቡድናችን ከ{partner} ጋር እንዲስተባበር ጥያቄ ማስመዝገብ ትችያለሽ። እንዲያገኙሽ? ለአዎ አንድ ተጫኚ። ለአይ ሁለት ተጫኚ። ለመድገም ዜሮ፣ ወደ ዋና ምርጫ ለመመለስ ዘጠኝ ተጫኚ።",
     om: "Deeggarsa {category} filatte. Lesua gaaffii keessan galmeessuun gareen deeggarsaa keenya {partner} wajjin akka qindeessu gochuu dandeessa. Gareen deeggarsaa keenya si quunnamuu barbaadda? Eeyyeeff 1. Lakkiif 2. Irra deebi'uuf 0, menu guddaatti deebi'uuf 9 tuqi.",
     ti: "{category} ደገፍ መሪጽኪ። ለሷ ብዛዕባ ሕቶኺ ሕቶ ኣቕሪቡ ጋንንታዊ ደገፍና ምስ {partner} ክትሰማማዕ ይኽእል። ጋንንታዊ ደገፍና ክትራኸበኪ ትደልዪ? እወ 1. ኣይኮነን 2. እንደገና ንምስማዕ 0, ናብ ቀንዲ መርሓጎ 9 ጠውቒ።",
     en: "You selected {category} support. Lesua can record a request and ask our support team to coordinate with {partner}. Would you like a member of the Lesua support team to contact you? Press 1 for yes. Press 2 for no. Press 0 to repeat, press 9 to return to the main menu.",
