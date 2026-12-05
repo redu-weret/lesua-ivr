@@ -71,7 +71,7 @@ export const PROMPTS = {
   },
 
   "contact-time": {
-    am: "የድጋፍ ቡድናችን ግንኙነት እንዲያደርግሽ ከፈለግሽ፣ ለመገናኛ ምቹ የሆነውን ሰዓት ምረጪ። ለጠዋት፣ ከ6 ሰዓት እስከ 12 ሰዓት፣ አንድ ተጫኚ። ከሰዓት በኋላ፣ ከ12 ሰዓት እስከ 6 ሰዓት፣ ሁለት ተጫኚ። ምሽት፣ ከ6 ሰዓት እስከ 10 ሰዓት፣ ሶስት ተጫኚ። ልዩ ሰዓት ለመምረጥ አራት ተጫኚ። ጥሪ ካልተፈለገ ወይም ሌላ የመገናኛ መንገድ ከመረጥሽ አምስት ተጫኚ። ለመድገም ዜሮ፣ ወደ ኋላ ለመመለስ ዘጠኝ ተጫኚ።",
+    am: "የድጋፍ ቡድናችን እንዲያገኙሽ ከፈለግሽ፣ ለመገናኛ ምቹ የሆነውን ሰዓት ምረጪ። ለጠዋት፣ ከ6 ሰዓት እስከ 12 ሰዓት፣ አንድ ተጫኚ። ከሰዓት በኋላ፣ ከ12 ሰዓት እስከ 6 ሰዓት፣ ሁለት ተጫኚ። ምሽት፣ ከ6 ሰዓት እስከ 10 ሰዓት፣ ሶስት ተጫኚ። ልዩ ሰዓት ለመምረጥ አራት ተጫኚ። ጥሪ ካልተፈለገ ወይም ሌላ የመገናኛ መንገድ ከመረጥሽ አምስት ተጫኚ። ለመድገም ዜሮ፣ ወደ ኋላ ለመመለስ ዘጠኝ ተጫኚ።",
     om: "Gareen deeggarsaa keenya si quunnamuu yoo barbaadde, yeroo quunnamtii isiniif mijata filadhaa. Ganama, sa'aatii 6 hanga 12, 1 tuqi. Waaree booda, sa'aatii 12 hanga 18, 2 tuqi. Galgala, sa'aatii 18 hanga 22, 3 tuqi. Yeroo adda ta'e filachuuf 4 tuqi. Bilbila yoo hin barbaadne yookaan mala quunnamtii biraa filachuuf 5 tuqi. Irra deebi'uuf 0, duubatti deebi'uuf 9 tuqi.",
     ti: "ጋንንታዊ ደገፍና ክትራኸበኪ እንተደሊኺ፣ ንርክብ ዝምችእ ግዜ ምረጺ። ቅድሚ ሰዓት፣ ካብ 6 ክሳብ 12፣ ሓደ ጠውቒ። ድሕሪ ሰዓት፣ ካብ 12 ክሳብ 6፣ ክልተ ጠውቒ። ምሽት፣ ካብ 6 ክሳብ 10፣ ሰለስተ ጠውቒ። ፍሉይ ግዜ ንምምራጽ ኣርባዕተ ጠውቒ። ጻውዒት እንተዘይደሊኺ ወይ ካልእ መገዲ ርክብ ክትመርጺ ሓሙሽተ ጠውቒ። እንደገና ንምስማዕ ዜሮ፣ ንድሕሪት ንምምላስ ትሽዓተ ጠውቒ።",
     en: "If you would like our support team to contact you, please choose a time when it is safe for you to receive a call. For morning, 6 AM to 12 PM, press 1. For afternoon, 12 PM to 6 PM, press 2. For evening, 6 PM to 10 PM, press 3. To give a specific time, press 4. For no calls, or to choose another contact method, press 5. Press 0 to repeat, press 9 to go back.",
@@ -120,7 +120,7 @@ export const PROMPTS = {
   },
 
   "no-contact": {
-    am: "ግንኙነት ስላልፈለግሽ ጥያቄ አንልክም። አጠቃላይ መረጃ ወይም የአደጋ ጊዜ ቁጥሮችን ማግኘት ትችያለሽ። መረጃ ለመስማት አንድ፣ የአደጋ ጊዜ ቁጥሮችን ለመስማት ሁለት፣ ወደ ዋና ምርጫ ለመመለስ ዘጠኝ ተጫኚ።",
+    am: "ስላልፈለግሽ ጥያቄ አንልክም። አጠቃላይ መረጃ ወይም የአደጋ ጊዜ ቁጥሮችን ማግኘት ትችያለሽ። መረጃ ለመስማት አንድ፣ የአደጋ ጊዜ ቁጥሮችን ለመስማት ሁለት፣ ወደ ዋና ምርጫ ለመመለስ ዘጠኝ ተጫኚ።",
     om: "Quunnamtii waan hin barbaanneef gaaffiin hin ergamu. Odeeffannoo waliigalaa yookaan lakkoofsa ariifachiisaa argachuu dandeessa. Odeeffannoo dhaggeeffachuuf 1, lakkoofsa ariifachiisaaf 2, menu guddaatti deebi'uuf 9 tuqi.",
     ti: "ርክብ ስለዘይደለኹስ ሕቶ ኣይልኣኽን። ሓፈሻዊ ሓበሬታ ወይ ናይ ህጹጽ ቁጽርታት ክትረክቢ ትኽእሊ። ሓበሬታ ንምስማዕ ሓደ፣ ናይ ህጹጽ ቁጽርታት ንምስማዕ ክልተ፣ ናብ ቀንዲ መርሓጎ ትሽዓተ ጠውቒ።",
     en: "Because you chose no contact, we will not send a support request. You can still hear general information or emergency contact numbers. Press 1 for information. Press 2 for emergency numbers. Press 9 to return to the main menu.",
@@ -197,7 +197,7 @@ export const PROMPTS = {
   },
 
   "withdraw-confirm": {
-    am: "ጥያቄውን ማሰረዝ ከለሷ ጋር ያለውን ግንኙነት በሙሉ ያቆማል። በማንኛውም ጊዜ አዲስ ጥያቄ ማቅረብ ትችያለሽ። ጥያቄውን ለማሰረዝ አንድ፣ ለመያዝ ሁለት፣ ወደ ኋላ ለመመለስ ዘጠኝ ተጫኚ።",
+    am: "ጥያቄውን ማሰረዝ ከለሷ ጋር ያለውን ትስስር በሙሉ ያቆማል። በማንኛውም ጊዜ አዲስ ጥያቄ ማቅረብ ትችያለሽ። ጥያቄውን ለማሰረዝ አንድ፣ ለመያዝ ሁለት፣ ወደ ኋላ ለመመለስ ዘጠኝ ተጫኚ።",
     om: "Gaaffii haquun quunnamtii Lesua guutuu addaan kuta. Yeroo barbaaddan gaaffii haaraa galchuu dandeessa. Haquuf 1, qabachuuf 2, duubatti deebi'uuf 9 tuqi.",
     ti: "ሕቶ ምስራዝ ምስ ለሷ ዘሎ ርክብ ብምሉኡ የቋርጽ። ኣብ ዝኾነ ግዜ ሓድሽ ሕቶ ኣቅርቢ ትኽእሊ። ሕቶ ንምስራዝ ሓደ፣ ንምሓዝ ክልተ፣ ንድሕሪት ንምምላስ ትሽዓተ ጠውቒ።",
     en: "Withdrawing stops all contact from Lesua about this request. You can make a new request at any time. Press 1 to withdraw the request. Press 2 to keep it. Press 9 to go back.",
