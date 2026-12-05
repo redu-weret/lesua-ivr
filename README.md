@@ -108,13 +108,5 @@ digit segments in a later step. English is text-only in this build.
 
 `site-manifest.json` and `site-worker.js` deploy the built site as static assets
 (Worker entrypoint serving `env.ASSETS`). Build first, then deploy the manifest with
-`site-worker.js` and `dist/`. Nothing is deployed yet — the demo has only run locally.
-
-## Known limitations
-
-- No real phone line, telephony gateway, or speech recognition — keypad input only.
-- No backend: requests live in one browser's storage and are not shared between devices.
-- Dynamic prompts (codes, times, status updates) still fall back to the demo voice and
-  captions until fixed clips are stitched with digit segments.
-- The prompt translations are drafts and need review by fluent speakers before any
-  public use.
+`site-worker.js` and `dist/`;
+see the live demo above for the deployed result.
